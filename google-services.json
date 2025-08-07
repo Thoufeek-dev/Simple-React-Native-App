@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223172751536",
+    "project_id": "rummy-score-tracker-92a9c",
+    "storage_bucket": "rummy-score-tracker-92a9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223172751536:android:dfc36eb6f44902017a8b75",
+        "android_client_info": {
+          "package_name": "com.Vectorus.RummyScoreTracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB11ZRMA8sZ436G5qcmZHcJY-0o5gijrsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

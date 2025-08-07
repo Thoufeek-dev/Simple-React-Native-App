@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Mobile_movie_App",
-    "slug": "Mobile_movie_App",
+    "name": "Rummy_score_tracker",
+    "slug": "rummy_score_tracker",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "mobilemovieapp",
+    "icon": "./assets/images/rummy_score_logo.png",
+    "scheme": "rummy",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -16,6 +16,7 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "package": "com.Vectorus.RummyScoreTracker",
       "edgeToEdgeEnabled": true
     },
     "web": {
@@ -37,6 +38,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "efa5d143-059d-49d6-b793-a4f778236188"
+      }
     }
   }
 }
